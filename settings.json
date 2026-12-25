@@ -31,9 +31,12 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to SoloPlayz!",
-        "Want Cheap Premium Server? https://discord.gg/VRMUnDkf95"
+        "I'm a regular chutiya player",
+        "Ek g4nd pe repta mara na sadak pe hgta firega chadermod",
+        "jnl apna kam kr"
+        "Mood chud gya bhai", 
+        "OK bhai chl ab jhuk jaa mujhe tere piche se kuch kam Hai", 
+        "wsup man",
       ]
     },
     "chat-log": true,
@@ -60,9 +63,9 @@
   "modules": {
     "avoidMobs": true,
     "combat": true,
-    "beds": false,
+    "beds": true,
     "chat": true,
-    "console-commands": true
+    "console-commands": false
   },
   "combat": {
     "attack-mobs": true,
