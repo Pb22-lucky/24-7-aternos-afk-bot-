@@ -31,12 +31,15 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular chutiya player",
-        "Ek g4nd pe repta mara na sadak pe hgta firega chadermod",
-        "jnl apna kam kr"
-        "Mood chud gya bhai", 
-        "OK bhai chl ab jhuk jaa mujhe tere piche se kuch kam Hai", 
-        "wsup man",
+  "I'm a regular chutiya player",
+  "Ek g4nd pe repta mara na sadak pe hgta firega chadermod",
+  "jnl apna kam kr",
+  "Mood chud gya bhai",
+  "OK bhai chl ab jhuk jaa mujhe tere piche se kuch kam Hai",
+  "wsup man", 
+  "Aaja pvp karte hain agar dum hai to",
+  "Server lag ho raha hai ya mera net hag raha hai?",
+  "Bhai diamond de de gareeb ki dua lagegi"
       ]
     },
     "chat-log": true,
